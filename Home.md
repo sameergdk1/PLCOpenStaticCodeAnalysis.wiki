@@ -1,7 +1,9 @@
 # Welcome to the PLCOpenStaticCodeAnalysis wiki!
 
 ## PLCOpen - Coding Guidelines
+
 ***
+## Naming Rules
 ### N1 Avoid physical addresses
 ### N2 Define type prefixes for Variables
 ### N3 Define the names to avoid
@@ -14,7 +16,7 @@
 ### N10 Define name prefixes for user defined types
 
 ***
-
+## Comment Rules
 ### C1 Comments shall describe the intention of the code
 ### C2 All elements shall be commented
 ### C3 Avoid nested comments
@@ -23,7 +25,7 @@
 ### C6 Define comments language
 
 ***
-
+## Coding Practices
 ### CP1 Access to a member shall be by name
 ### CP2 All code shall be used in the application
 ### CP3 All variables shall be initialized before being used
@@ -54,7 +56,7 @@
 ### CP28 Time and physical measures comparison shall not be equality or inequality
 
 ***
-
+## Language practice
 ### L1 Define indentation
 ### L2 (FBD) Avoid assignments of intermediate results within networks
 ### L3 (FBD) Define maximum complexity of single network
