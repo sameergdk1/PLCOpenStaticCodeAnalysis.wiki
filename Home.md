@@ -3,7 +3,9 @@
 ## PLCOpen - Coding Guidelines
 
 ***
+
 ## Naming Rules
+
 ### N1 Avoid physical addresses
 ### N2 Define type prefixes for Variables
 ### N3 Define the names to avoid
@@ -17,6 +19,7 @@
 
 ***
 ## Comment Rules
+
 ### C1 Comments shall describe the intention of the code
 ### C2 All elements shall be commented
 ### C3 Avoid nested comments
@@ -26,6 +29,7 @@
 
 ***
 ## Coding Practices
+
 ### CP1 Access to a member shall be by name
 ### CP2 All code shall be used in the application
 ### CP3 All variables shall be initialized before being used
@@ -57,6 +61,7 @@
 
 ***
 ## Language practice
+
 ### L1 Define indentation
 ### L2 (FBD) Avoid assignments of intermediate results within networks
 ### L3 (FBD) Define maximum complexity of single network
@@ -76,6 +81,7 @@
 ### L17 (ST) Each IF instruction should have an ELSE clause
 
 ***
+## Misc
 
 ### E1 Dynamic memory allocation shall not be used
 ### E2 Pointer arithmetic shall not be used
